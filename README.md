@@ -1,7 +1,7 @@
 # TAFAL
 
 This repository contains the code for **TAFAL**.  
-It is anonymized for double-blind NeurIPS review.
+It is anonymized for double-blind TMLR review.
 
 ## Comparison of Model Merging Capabilities
 
